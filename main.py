@@ -1,7 +1,9 @@
 from pathlib import Path
-
-line = "Tip: If life is stuck at 99%, jiggle the router, drink some water, and call the buffering 'character development.'"
-print(line)
-output = Path("/output/entry.txt")
-output.parent.mkdir(parents=True, exist_ok=True)
-output.write_text(line + "\n", encoding="utf-8")
+opening = "Loading tip: if adulthood feels stuck at 99%,"
+action = " try eating a snack, taking a nap,"
+punchline = " and pretending the tutorial was optional."
+tip = opening + action + punchline
+print(tip)
+output_dir = Path("/output")
+output_dir.mkdir(parents=True, exist_ok=True)
+(output_dir / "entry.txt").write_text(tip + "\n", encoding="utf-8")
